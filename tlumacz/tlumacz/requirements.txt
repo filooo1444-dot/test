@@ -1,0 +1,5 @@
+numpy<2
+soundcard
+SpeechRecognition==3.10.4
+deep-translator
+pyinstaller
